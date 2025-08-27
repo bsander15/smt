@@ -1,0 +1,134 @@
+{
+  "name": "rapid-smt",
+  "version": "9.0.0",
+  "productName": "RapidFlight Software Maintenance Tool",
+  "description": "Application to mangage software on RapidFlight aircraft",
+  "author": "Bernie Sander",
+  "private": true,
+  "main": "public/electron.js",
+  "homepage": ".",
+  "type": "module",
+  "dependencies": {
+    "@headlessui/react": "^1.7.18",
+    "@heroicons/react": "^2.1.1",
+    "@mui/icons-material": "^6.1.2",
+    "@mui/lab": "^6.0.0-beta.10",
+    "@mui/material": "^6.1.2",
+    "@mui/x-tree-view": "^7.18.0",
+    "@react-pdf/renderer": "^4.3.0",
+    "@react-spring/web": "^9.7.4",
+    "@react-three/drei": "^9.80.0",
+    "@react-three/fiber": "^8.13.0",
+    "@reduxjs/toolkit": "^2.1.0",
+    "@tailwindcss/typography": "^0.5.15",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "adm-zip": "^0.5.10",
+    "axios": "^1.6.7",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "electron-is-dev": "^3.0.1",
+    "electron-log": "^5.2.2",
+    "electron-updater": "^6.2.1",
+    "ldrs": "^1.0.1",
+    "node-mavlink": "^2.0.5",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-error-boundary": "^4.0.13",
+    "react-icons": "^5.0.1",
+    "react-markdown": "^9.0.1",
+    "react-redux": "^9.1.0",
+    "react-scripts": "5.0.1",
+    "react-syntax-highlighter": "^15.5.0",
+    "serialport": "^12.0.0",
+    "simple-git": "^3.24.0",
+    "three": "^0.155.0",
+    "web-vitals": "^2.1.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "dev": "concurrently -k \"cross-env BROWSER=none npm run start\" \"wait-on http://localhost:3000 && electron .\"",
+    "build:linux": "react-scripts build && electron-builder",
+    "build:windows": "cross-env NODE_OPTIONS=--max_old_space_size=4096 react-scripts build && electron-builder",
+    "test": "react-scripts test",
+    "test:autopilot": "node public/__tests__/run-tests.js",
+    "eject": "react-scripts eject",
+    "electron": "electron --trace-warnings .",
+    "react-devtools": "react-devtools",
+    "generate-atp-pdf": "node scripts/generateATPReport.js"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all",
+      "not safari < 10",
+      "not chrome < 51",
+      "not android < 5",
+      "not ie < 12"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "@babel/plugin-transform-private-property-in-object": "^7.23.4",
+    "concurrently": "^8.2.2",
+    "electron": "^28.1.4",
+    "electron-builder": "^26.0.17",
+    "react-devtools": "^5.0.0",
+    "tailwindcss": "^3.4.1",
+    "wait-on": "^7.2.0"
+  },
+  "build": {
+    "appId": "smt",
+    "artifactName": "${name}-${version}.${ext}",
+    "publish": {
+      "provider": "generic",
+      "url": "https://gitlab.rapidflight.aero/api/v4/projects/227/packages/generic/${name}/dist"
+    },
+    "directories": {
+      "buildResources": "assets"
+    },
+    "files": [
+      "build/**/*",
+      "tools/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "tools/",
+        "to": "tools/",
+        "filter": "**/*"
+      }
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "**/tools/**"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ]
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ]
+    }
+  }
+}

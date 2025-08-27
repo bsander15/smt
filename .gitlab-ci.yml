@@ -1,0 +1,83 @@
+stages:
+  - build
+  - upload
+  - release
+
+build:
+  tags:
+    - powershell
+  image: 
+    name: rapidflight/smt:latest
+    pull_policy: always
+  stage: build
+  rules:
+    - if: $CI_COMMIT_TAG
+      when: never
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+  variables:
+    CI: "false"
+  script:
+    - ls $CI_PROJECT_DIR
+    - $env:VERSION = (node -p "require('./package.json').version")
+    - $env:APPNAME = (node -p "require('./package.json').name")
+    - echo "VERSION=$env:VERSION" > variables.env
+    - echo "APPNAME=$env:APPNAME" >> variables.env
+    - npm -v
+    - echo "Installing dependencies for Windows..."
+    - npm install
+    - echo "Starting Windows build..."
+    - npm run build:windows
+    - echo "Windows build complete."
+    - copy installer.bat dist\installer.bat
+    - copy stlink-driver.zip dist\stlink-driver.zip
+  artifacts:
+    reports:
+      dotenv: variables.env
+    paths:
+      - $CI_PROJECT_DIR/dist/*.*
+
+upload_to_sharepoint:
+  image: python:3.9
+  dependencies:
+    - build
+  stage: upload
+  rules:
+    - if: $CI_COMMIT_TAG
+      when: never
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+  variables:
+    GIT_SUBMODULE_STRATEGY: recursive
+    GIT_SUBMODULE_FORCE_HTTPS: "true"
+  before_script:
+    - pip install requests
+  script:
+    - python upload-to-sharepoint.py $VERSION $CI_PROJECT_DIR/dist
+
+upload_to_package_registry:
+  tags:
+    - ruby
+  dependencies:
+    - build
+  stage: upload
+  rules:
+    - if: $CI_COMMIT_TAG
+      when: never
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+  script:
+    - 'curl --fail-with-body --header "JOB-TOKEN: $CI_JOB_TOKEN" --upload-file "$CI_PROJECT_DIR/dist/$APPNAME-$VERSION.exe" "https://gitlab.rapidflight.aero/api/v4/projects/$CI_PROJECT_ID/packages/generic/$APPNAME/dist/$APPNAME-$VERSION.exe"'
+    - 'curl --fail-with-body --header "JOB-TOKEN: $CI_JOB_TOKEN" --upload-file "$CI_PROJECT_DIR/dist/latest.yml" "https://gitlab.rapidflight.aero/api/v4/projects/$CI_PROJECT_ID/packages/generic/$APPNAME/dist/latest.yml"'
+    - 'curl --fail-with-body --header "JOB-TOKEN: $CI_JOB_TOKEN" --upload-file "$CI_PROJECT_DIR/dist/$APPNAME-$VERSION.exe.blockmap" "https://gitlab.rapidflight.aero/api/v4/projects/$CI_PROJECT_ID/packages/generic/$APPNAME/dist/$APPNAME-$VERSION.exe.blockmap"'
+
+release:
+  image: registry.gitlab.com/gitlab-org/release-cli
+  dependencies:
+    - build
+  stage: release
+  rules:
+    - if: $CI_COMMIT_TAG
+      when: never 
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+  script:
+    - echo $VERSION
+    - echo $APPNAME
+    - release-cli create --name "$VERSION" --description release-notes/$VERSION.md --tag-name "$VERSION" --ref "$CI_COMMIT_REF_NAME" --assets-link "{\"name\":\"$APPNAME-$VERSION\",\"url\":\"https://gitlab.rapidflight.aero/rapidflight/software-maintenance-tool/-/jobs/artifacts/$VERSION/download?job=build\"}"

@@ -1,0 +1,662 @@
+{
+  "platforms": [
+    {
+      "name": "M2 V3",
+      "family": "M2",
+      "type": "305",
+      "config": "300",
+      "surfaces": [
+        {
+          "name": "Left Aileron",
+          "servoChannel": "SERVO2"
+        },
+        {
+          "name": "Right Aileron",
+          "servoChannel": "SERVO3"
+        },
+        {
+          "name": "Left Elevator",
+          "servoChannel": "SERVO4"
+        },
+        {
+          "name": "Right Elevator",
+          "servoChannel": "SERVO5"
+        },
+        {
+          "name": "Rudder",
+          "servoChannel": "SERVO6"
+        },
+        {
+          "name": "Left Flap",
+          "servoChannel": "SERVO7"
+        },
+        {
+          "name": "Right Flap",
+          "servoChannel": "SERVO8"
+        }
+      ],
+      "firmwareIds": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "name": "SPX2",
+      "family": "SPX",
+      "type": "205",
+      "config": "210",
+      "surfaces": [
+        {
+          "name": "Left_Aileron",
+          "servoChannel": "SERVO2",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": -1,
+          "roll_right": 1,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Right_Aileron",
+          "servoChannel": "SERVO3",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 1,
+          "roll_right": -1,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Left_Ruddervator",
+          "servoChannel": "SERVO4",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": -1,
+          "yaw_right": 1
+        },
+        {
+          "name": "Right_Ruddervator",
+          "servoChannel": "SERVO5",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 1,
+          "yaw_right": -1
+        }
+      ],
+      "firmwareIds": [
+        "1",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "name": "SPX3",
+      "family": "SPX",
+      "type": "205",
+      "config": "300",
+      "surfaces": [
+        {
+          "name": "Left_Aileron",
+          "servoChannel": "SERVO2",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": -1,
+          "roll_right": 1,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Right_Aileron",
+          "servoChannel": "SERVO3",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 1,
+          "roll_right": -1,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Left_Ruddervator",
+          "servoChannel": "SERVO4",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": -1,
+          "yaw_right": 1
+        },
+        {
+          "name": "Right_Ruddervator",
+          "servoChannel": "SERVO5",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 1,
+          "yaw_right": -1
+        },
+        {
+          "name": "Left_Flap",
+          "servoChannel": "SERVO6",
+          "pitch_up": 0,
+          "pitch_down": 0,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Right_Flap",
+          "servoChannel": "SERVO7",
+          "pitch_up": 0,
+          "pitch_down": 0,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 0,
+          "yaw_right": 0
+        }
+      ],
+      "firmwareIds": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "name": "SPX-SD",
+      "family": "SPX",
+      "type": "205",
+      "config": "301",
+      "hidden": true,
+      "surfaces": [
+        {
+          "name": "Left_Aileron",
+          "servoChannel": "SERVO2",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": -1,
+          "roll_right": 1,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Right_Aileron",
+          "servoChannel": "SERVO3",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 1,
+          "roll_right": -1,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Left_Ruddervator",
+          "servoChannel": "SERVO4",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": -1,
+          "yaw_right": 1
+        },
+        {
+          "name": "Right_Ruddervator",
+          "servoChannel": "SERVO5",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 1,
+          "yaw_right": -1
+        },
+        {
+          "name": "Left_Flap",
+          "servoChannel": "SERVO6",
+          "pitch_up": 0,
+          "pitch_down": 0,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Right_Flap",
+          "servoChannel": "SERVO7",
+          "pitch_up": 0,
+          "pitch_down": 0,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 0,
+          "yaw_right": 0
+        }
+      ],
+      "firmwareIds": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "name": "SPX-C",
+      "family": "SPX",
+      "type": "205",
+      "config": "305",
+      "surfaces": [
+        {
+          "name": "Left_Aileron",
+          "servoChannel": "SERVO2",
+          "min": -175,
+          "max": 250,
+          "pitch_up": 0,
+          "pitch_down": 0,
+          "roll_left": -1,
+          "roll_right": 1,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Right_Aileron",
+          "servoChannel": "SERVO4",
+          "min": -250,
+          "max": 175,
+          "pitch_up": 0,
+          "pitch_down": 0,
+          "roll_left": 1,
+          "roll_right": -1,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Left_Ruddervator",
+          "servoChannel": "SERVO6",
+          "min": -350,
+          "max": 350,
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": -1,
+          "yaw_right": 1
+        },
+        {
+          "name": "Right_Ruddervator",
+          "servoChannel": "SERVO8",
+          "min": -350,
+          "max": 350,
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 1,
+          "yaw_right": -1
+        }
+      ],
+      "firmwareIds": [
+        "1",
+        "4",
+        "5",
+        "6"
+      ],
+      "metaPackages": [
+        {
+          "version": "1.0-TST",
+          "packages": [
+            {
+              "name": "RfArdupilot",
+              "version": "1.0-SPX-TST",
+              "commit_sha": "bf3ac12d179ef719443fdee6e1c5e3beb2a1e543",
+              "sharepoint_item_id": "01BU3EO33SYFFAGB34IVDLLCB53DZMTJGP"
+            },
+            {
+              "name": "AirDataModule",
+              "version": "1.0-Common-TST",
+              "commit_sha": "16b71f95ac5cd06192f3ff14bbb570ceef97850b",
+              "sharepoint_item_id": "01BU3EO336LWUCUKBQ4VHIGXFPE5EESTE7"
+            },
+            {
+              "name": "LuaScripts",
+              "version": "1.0-SPX-TST",
+              "commit_sha": "feba87bffd6775bbae5ec283c8f9cb91390be8bc",
+              "sharepoint_item_id": "01BU3EO35IFP7AI4TEQFA2DTT7MF4DDQNZ"
+            }
+          ],
+          "programs": [
+            "1"
+          ],
+          "createdAt": "2025-07-21T21:24:18.988Z"
+        }
+      ]
+    },
+    {
+      "name": "SPX-T",
+      "family": "SPXT",
+      "type": "205",
+      "config": "306",
+      "surfaces": [
+        {
+          "name": "Left_Aileron",
+          "servoChannel": "SERVO2",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": -1,
+          "roll_right": 1,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Right_Aileron",
+          "servoChannel": "SERVO3",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 1,
+          "roll_right": -1,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Left_Ruddervator",
+          "servoChannel": "SERVO4",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": -1,
+          "yaw_right": 1
+        },
+        {
+          "name": "Right_Ruddervator",
+          "servoChannel": "SERVO5",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 1,
+          "yaw_right": -1
+        },
+        {
+          "name": "Left_Flap",
+          "servoChannel": "SERVO6",
+          "pitch_up": 0,
+          "pitch_down": 0,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Right_Flap",
+          "servoChannel": "SERVO7",
+          "pitch_up": 0,
+          "pitch_down": 0,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 0,
+          "yaw_right": 0
+        }
+      ],
+      "firmwareIds": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "name": "Legacy E2",
+      "family": "E2",
+      "type": "303",
+      "config": "100",
+      "hidden": true,
+      "surfaces": [
+        {
+          "name": "Left Aileron",
+          "servoChannel": "SERVO2",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": -1,
+          "roll_right": 1,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Right Aileron",
+          "servoChannel": "SERVO3",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 1,
+          "roll_right": -1,
+          "yaw_left": 0,
+          "yaw_right": 0
+        },
+        {
+          "name": "Left Elevator",
+          "servoChannel": "SERVO4",
+          "pitch_up": -1,
+          "pitch_down": 1,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 1,
+          "yaw_right": -1
+        },
+        {
+          "name": "Right Elevator",
+          "servoChannel": "SERVO5",
+          "pitch_up": 1,
+          "pitch_down": -1,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 1,
+          "yaw_right": -1
+        },
+        {
+          "name": "Rudder",
+          "servoChannel": "SERVO6",
+          "pitch_up": 0,
+          "pitch_down": 0,
+          "roll_left": 0,
+          "roll_right": 0,
+          "yaw_left": 0,
+          "yaw_right": 0
+        }
+      ],
+      "firmwareIds": [
+        "1",
+        "5"
+      ]
+    },
+    {
+      "name": "E2 Gen2",
+      "family": "E2",
+      "type": "303",
+      "config": "200",
+      "surfaces": [
+        {
+          "name": "Left Aileron",
+          "servoChannel": "SERVO2"
+        },
+        {
+          "name": "Right Aileron",
+          "servoChannel": "SERVO3"
+        },
+        {
+          "name": "Left Elevator",
+          "servoChannel": "SERVO4"
+        },
+        {
+          "name": "Right Elevator",
+          "servoChannel": "SERVO5"
+        },
+        {
+          "name": "Rudder",
+          "servoChannel": "SERVO6"
+        },
+        {
+          "name": "Left Flap",
+          "servoChannel": "SERVO7"
+        },
+        {
+          "name": "Right Flap",
+          "servoChannel": "SERVO8"
+        }
+      ],
+      "firmwareIds": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "metaPackages": [
+        {
+          "version": "1.0-EXP",
+          "packages": [
+            {
+              "name": "RfArdupilot",
+              "version": "1.0-E2-EXP",
+              "commit_sha": "b1e8f0d85a5241a7f819a59f791d14123cd8620c",
+              "sharepoint_item_id": "01BU3EO35LTBAWG26AJFG2BCPPLLSSQRH2"
+            },
+            {
+              "name": "VmsController",
+              "version": "1.0-E2-EXP",
+              "commit_sha": "470d37b9336d8083b9545c55450fe7165670a7b0",
+              "sharepoint_item_id": "01BU3EO32E3VKOQFVNQBFYPXXGAMW4G4LN"
+            },
+            {
+              "name": "PowerController",
+              "version": "1.0-Common-EXP",
+              "commit_sha": "bfe4e57017fa972c12db71bdd8efbf8cf5254c34",
+              "sharepoint_item_id": "01BU3EO35IQWZ5APQ2P5B2BDJOJDXUQ7P4"
+            },
+            {
+              "name": "AirDataModule",
+              "version": "1.0-Common-TST",
+              "commit_sha": "f899fbb9b8f1e18819edd91553458deb386101c9",
+              "sharepoint_item_id": "01BU3EO336LWUCUKBQ4VHIGXFPE5EESTE7"
+            },
+            {
+              "name": "LuaScripts",
+              "version": "1.0-E2-TST",
+              "commit_sha": "ffdd2da62247ad7fcec1f58a1d2829afebb7022c",
+              "sharepoint_item_id": "01BU3EO37SXU44FO6ZJVCJAFILOQMAM7JI"
+            }
+          ],
+          "programs": [],
+          "createdAt": "2025-07-21T20:17:03.630Z"
+        }
+      ]
+    },
+    {
+      "name": "Vista",
+      "family": "Vista",
+      "type": "103",
+      "config": "100",
+      "surfaces": [],
+      "firmwareIds": [
+        "1"]
+    }
+  ],
+  "modules": [
+    {
+      "name": "PoleStar",
+      "bitPosition": 0
+    },
+    {
+      "name": "LeidosVBN",
+      "bitPosition": 1
+    },
+    {
+      "name": "CRPA",
+      "bitPosition": 2
+    },
+    {
+      "name": "USD1",
+      "bitPosition": 3
+    },
+    {
+      "name": "CKL",
+      "bitPosition": 4
+    }
+  ],
+  "gitlabToken": "GITLAB_TOKEN_PLACEHOLDER",
+  "qmsSiteId": "rapidflight.sharepoint.com,cde60e90-ae97-4df5-8730-44db444322c8,ef38c659-6315-45bb-a72a-a85b4d421970",
+  "qmsDriveId": "b!kA7mzZeu9U2HMETbREMiyFnGOO8VY7tFpyqoW01CGXC-BPWGP91DSY3KsgLUciVK",
+  "releasesDriveIds": {
+    "AirDataModule": "b!OFIZpsjeSUOl3_D1Jn-hSnf2kdnQtjREg5hKfCmhOQphjSmKSe0ERIq5LxmTIJvD",
+    "LuaScripts": "b!OFIZpsjeSUOl3_D1Jn-hSnf2kdnQtjREg5hKfCmhOQp3cDLh0mRVSY2sgPvaa0og",
+    "PowerController": "b!OFIZpsjeSUOl3_D1Jn-hSnf2kdnQtjREg5hKfCmhOQrpkg0aGrujSbyPC6rrsDF2",
+    "RfArdupilot": "b!OFIZpsjeSUOl3_D1Jn-hSnf2kdnQtjREg5hKfCmhOQoksCYtEpKETZ5EaBFJAhFS",
+    "VmsController": "b!OFIZpsjeSUOl3_D1Jn-hSnf2kdnQtjREg5hKfCmhOQq3X7ees_h2QYA58_lcm_mw",
+    "KdeEsc": "b!OFIZpsjeSUOl3_D1Jn-hSnf2kdnQtjREg5hKfCmhOQp0141AosAkTIwJpPE59ohz"
+  },
+  "serializer": {
+    "ip": "10.1.0.5",
+    "port": 8081,
+    "partNumbers": {
+      "AirDataModule": [
+        "1020123"
+      ],
+      "PowerController": [
+        "PRJ-00105"
+      ],
+      "RfArdupilot": [
+        "CMP-002-00094",
+        "1022534"
+      ],
+      "VmsController": [
+        "PRJ-00100"
+      ]
+    }
+  },
+  "programs": [
+    {
+      "name": "CENTCOM",
+      "id": "1"
+    }
+  ],
+  "firmware": [
+    {
+      "name": "RfArdupilot",
+      "gitLabProjectId": "261",
+      "id": "1"
+    },
+    {
+      "name": "VmsController",
+      "gitLabProjectId": "342",
+      "id": "2"
+    },
+    {
+      "name": "PowerController",
+      "gitLabProjectId": "340",
+      "id": "3"
+    },
+    {
+      "name": "AirDataModule",
+      "gitLabProjectId": "333",
+      "id": "4"
+    },
+    {
+      "name": "LuaScripts",
+      "gitLabProjectId": "204",
+      "id": "5"
+    },
+    {
+      "name": "KdeEsc",
+      "downloadExt": "dfu",
+      "id": "6"
+    }
+  ]
+}
